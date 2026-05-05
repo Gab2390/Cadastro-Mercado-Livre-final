@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Gerenciador de Clientes</title>
+    <link rel="stylesheet" href="stilos.css">
+    <!-- Importante: type="module" para os imports funcionarem[cite: 11] -->
+    <script type="module" src="js/app.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Gerenciador de Clientes</h1>
+        <form id="formularioCadastro">
+            <input type="text" id="nome" required placeholder="Nome do cliente">
+            <input type="email" id="email" required placeholder="E-mail">
+            <button type="submit">Cadastrar Cliente</button>
+            <div id="mensagem" class="mensagem"></div>
+        </form>
+
+        <div class="lista-container">
+            <h2>Clientes Cadastrados</h2>
+            <div id="listaClientes" class="lista-clientes"></div>
+        </div>
+    </div>
+</body>
+</html>
